@@ -7,10 +7,11 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 29.11.2026 [Why We're Doubling Down on One Codebase:...](https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html) - Zalando
 - 27.11.2026 [September 29 Outage Incident Report: Wha...](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/) - Spotify
 - 23.11.2026 [Stop asking users what they want](https://newsletter.posthog.com/p/user-interviews) - PostHog
-- 23.11.2026 [Holding the Door for Agents](https://fly.io/blog/holding-the-door-for-agents/) - Fly
 - 23.11.2026 [Why you shouldn't do application-level s...](https://planetscale.com/blog/why-you-shouldnt-do-app-level-sharding) - PlanetScale
+- 23.11.2026 [Holding the Door for Agents](https://fly.io/blog/holding-the-door-for-agents/) - Fly
 - 20.11.2026 [Petsem: Sometimes Dead Is Better](https://fly.io/blog/petsem/) - Fly
 - 19.11.2026 [The Pulse: What can we learn from the Ra...](https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/) - Gergely Orosz
 - 19.11.2026 [When Can You Ship on Offline Evals Alone...](https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/) - Spotify
@@ -53,7 +54,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 19.09.2026 [What I believe about the future of softw...](http://thorstenball.com/blog/2026/09/19/what-i-believe-about-the-future-of-software-development/) - Thorsten Ball
 - 15.09.2026 [How and Why We Bought 4x DGX Sparks](https://blog.alexellis.io/how-and-why-we-bought-4-dgx-sparks/) - Alex Ellis
 - 11.09.2026 [How I manage my agents](https://arslan.io/2026/09/11/how-i-manage-my-agents/) - Faith Arslan
-- 31.08.2026 [Scaling Reliable Experimentation in a Tw...](https://engineering.zalando.com/posts/2026/09/scaling-reliable-experimentation-in-two-sided-adtech-marketplace.html) - Zalando
 - 10.08.2026 [Joining Cursor](https://arslan.io/2026/08/10/joining-cursor/) - Faith Arslan
 - 29.07.2026 [Superlogical](https://mitchellh.com/writing/superlogical) - Mitchell Hashimoto
 - 22.07.2026 [Everyone Should Know SIMD](https://mitchellh.com/writing/everyone-should-know-simd) - Mitchell Hashimoto
