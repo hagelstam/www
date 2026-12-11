@@ -7,9 +7,11 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 11.12.2026 [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) - PlanetScale
 - 10.12.2026 [The Pulse: new gig offers devs $150-$250...](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/) - Gergely Orosz
-- 10.12.2026 [Blue Collar Security in the Quantum Age](https://fly.io/blog/post-quantum-blue-collar-security/) - Fly
 - 10.12.2026 [Introducing Major Version Upgrades for P...](https://planetscale.com/blog/introducing-postgres-major-version-upgrades) - PlanetScale
+- 10.12.2026 [Retiring P-256 and moving to post-quantu...](https://planetscale.com/blog/retiring-p-256-post-quantum-tls) - PlanetScale
+- 10.12.2026 [Blue Collar Security in the Quantum Age](https://fly.io/blog/post-quantum-blue-collar-security/) - Fly
 - 09.12.2026 [What's the rush? Postgres 19.0 at Planet...](https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale) - PlanetScale
 - 07.12.2026 [Every product needs email](https://newsletter.posthog.com/p/every-product-needs-email) - PostHog
 - 03.12.2026 [The Pulse: Is Amazon’s writing culture...](https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/) - Gergely Orosz
@@ -18,12 +20,10 @@ This page is automatically updated every night with the latest posts from blogs 
 - 29.11.2026 [Why We're Doubling Down on One Codebase:...](https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html) - Zalando
 - 27.11.2026 [September 29 Outage Incident Report: Wha...](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/) - Spotify
 - 23.11.2026 [Stop asking users what they want](https://newsletter.posthog.com/p/user-interviews) - PostHog
-- 23.11.2026 [Why you shouldn't do application-level s...](https://planetscale.com/blog/why-you-shouldnt-do-app-level-sharding) - PlanetScale
 - 23.11.2026 [Holding the Door for Agents](https://fly.io/blog/holding-the-door-for-agents/) - Fly
 - 20.11.2026 [Petsem: Sometimes Dead Is Better](https://fly.io/blog/petsem/) - Fly
 - 19.11.2026 [The Pulse: What can we learn from the Ra...](https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/) - Gergely Orosz
 - 19.11.2026 [When Can You Ship on Offline Evals Alone...](https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/) - Spotify
-- 19.11.2026 [Building PlanetScale with Insights Agent](https://planetscale.com/blog/building-planetscale-with-insights-agent) - PlanetScale
 - 13.11.2026 [Throwing Out The Phonebook](https://fly.io/blog/throwing-out-the-phonebook/) - Fly
 - 12.11.2026 [The Pulse: Details of incident.io’s AI...](https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/) - Gergely Orosz
 - 10.11.2026 [Go Turns 17](https://go.dev/blog/17years) - Go
