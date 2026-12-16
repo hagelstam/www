@@ -7,6 +7,9 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
+- 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
+- 14.12.2026 [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - Go
 - 11.12.2026 [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) - PlanetScale
 - 10.12.2026 [The Pulse: new gig offers devs $150-$250...](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/) - Gergely Orosz
 - 10.12.2026 [Introducing Major Version Upgrades for P...](https://planetscale.com/blog/introducing-postgres-major-version-upgrades) - PlanetScale
@@ -15,7 +18,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 09.12.2026 [What's the rush? Postgres 19.0 at Planet...](https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale) - PlanetScale
 - 07.12.2026 [Every product needs email](https://newsletter.posthog.com/p/every-product-needs-email) - PostHog
 - 03.12.2026 [The Pulse: Is Amazon’s writing culture...](https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/) - Gergely Orosz
-- 02.12.2026 [What would Postgres do?](https://planetscale.com/blog/what-would-postgres-do) - PlanetScale
 - 01.12.2026 [Declarative Event Streaming on Kubernete...](https://engineering.zalando.com/posts/2026/12/fabric-event-streams.html) - Zalando
 - 29.11.2026 [Why We're Doubling Down on One Codebase:...](https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html) - Zalando
 - 27.11.2026 [September 29 Outage Incident Report: Wha...](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/) - Spotify
@@ -30,7 +32,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 09.11.2026 [Not everything needs an LLM](https://newsletter.posthog.com/p/decision-models) - PostHog
 - 09.11.2026 [AI Product Management at Spotify: A View...](https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/) - Spotify
 - 06.11.2026 [Libghostty 1.0](https://mitchellh.com/writing/libghostty-1-0) - Mitchell Hashimoto
-- 06.11.2026 [Well, That Wasn't Fun: October 16 '26](https://fly.io/blog/well-that-wasnt-fun/) - Fly
 - 04.11.2026 [A new Go API for JSON](https://go.dev/blog/jsonv2) - Go
 - 02.11.2026 [Analytics has changed. Here's what to do...](https://newsletter.posthog.com/p/analytics-changed) - PostHog
 - 30.10.2026 [The Pulse: Time to rethink software secu...](https://blog.pragmaticengineer.com/the-pulse-time-to-rethink-software-security-because-of-ai/) - Gergely Orosz
@@ -41,7 +42,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 24.10.2026 [Be a tech bro](https://world.hey.com/dhh/be-a-tech-bro-30db1962) - DHH
 - 21.10.2026 [Help set Go's priorities for next year](https://go.dev/blog/survey2026-announce) - Go
 - 16.10.2026 [Advancing Generative Recommendation Infe...](https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm/) - Spotify
-- 16.10.2026 [Interactive refactoring in gopls](https://go.dev/blog/interactive-refactoring) - Go
 - 11.10.2026 [Automating Data Ingestion with a RAG Fly...](https://engineering.zalando.com/posts/2026/10/structure-automating-data-ingestion-with-a-rag-flywheel.html) - Zalando
 - 08.10.2026 [Introducing: Spotify Technology. Proven ...](https://engineering.atspotify.com/2026/10/introducing-spotify-technology-proven-at-spotify-now-yours/) - Spotify
 - 07.10.2026 [Thundering herd of circuit breakers](https://engineering.zalando.com/posts/2026/10/thundering-herd-of-circuit-breakers.html) - Zalando
