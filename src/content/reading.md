@@ -7,18 +7,18 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 18.12.2026 [Announcing external shards in Neki](https://planetscale.com/blog/announcing-external-shards-in-neki) - PlanetScale
 - 17.12.2026 [The Pulse: Anthropic & Microsoft teaming...](https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/) - Gergely Orosz
 - 17.12.2026 [Go, 256-bit ECC, and Post-Quantum Crypto...](https://go.dev/blog/go-256ecc-pqc) - Go
-- 16.12.2026 [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust) - PlanetScale
 - 16.12.2026 [Raising Agents With Nous Research](https://fly.io/blog/raising-agents-with-nous-research/) - Fly
-- 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
+- 16.12.2026 [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust) - PlanetScale
 - 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
+- 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
 - 14.12.2026 [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - Go
 - 11.12.2026 [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) - PlanetScale
 - 10.12.2026 [The Pulse: new gig offers devs $150-$250...](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/) - Gergely Orosz
 - 10.12.2026 [Introducing Major Version Upgrades for P...](https://planetscale.com/blog/introducing-postgres-major-version-upgrades) - PlanetScale
 - 10.12.2026 [Blue Collar Security in the Quantum Age](https://fly.io/blog/post-quantum-blue-collar-security/) - Fly
-- 10.12.2026 [Retiring P-256 and moving to post-quantu...](https://planetscale.com/blog/retiring-p-256-post-quantum-tls) - PlanetScale
 - 07.12.2026 [Every product needs email](https://newsletter.posthog.com/p/every-product-needs-email) - PostHog
 - 03.12.2026 [The Pulse: Is Amazon’s writing culture...](https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/) - Gergely Orosz
 - 01.12.2026 [Declarative Event Streaming on Kubernete...](https://engineering.zalando.com/posts/2026/12/fabric-event-streams.html) - Zalando
