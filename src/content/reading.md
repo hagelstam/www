@@ -7,13 +7,14 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 19.12.2026 [1 year as an engineer in marketing](https://samwho.dev/1-year-in-marketing/) - Sam Rose
 - 18.12.2026 [Announcing external shards in Neki](https://planetscale.com/blog/announcing-external-shards-in-neki) - PlanetScale
 - 17.12.2026 [The Pulse: Anthropic & Microsoft teaming...](https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/) - Gergely Orosz
 - 17.12.2026 [Go, 256-bit ECC, and Post-Quantum Crypto...](https://go.dev/blog/go-256ecc-pqc) - Go
 - 16.12.2026 [Raising Agents With Nous Research](https://fly.io/blog/raising-agents-with-nous-research/) - Fly
 - 16.12.2026 [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust) - PlanetScale
-- 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
 - 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
+- 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
 - 14.12.2026 [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - Go
 - 11.12.2026 [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) - PlanetScale
 - 10.12.2026 [The Pulse: new gig offers devs $150-$250...](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/) - Gergely Orosz
@@ -91,7 +92,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 27.09.2024 [It's hard to write code for computers, b...](https://erikbern.com/2024/09/27/its-hard-to-write-code-for-humans.html) - Erik Bernhardsson
 - 23.08.2024 [Scaling Sourcegraph’s managed multi-si...](https://bobheadxi.dev/multi-single-tenant/) - Robert Lin
 - 28.06.2024 [What can we remove?](https://stephango.com/remove) - Steph Ango
-- 01.06.2024 [A Commitment to Art and Dogs](https://samwho.dev/dogs/) - Sam Rose
 - 09.05.2024 [Kafka 101](https://highscalability.com/untitled-2/) - High Scalability
 - 09.05.2024 [Love is freedom](https://stephango.com/love) - Steph Ango
 - 07.04.2024 [Predicting solar eclipses with Python](https://erikbern.com/2024/04/07/predicting-solar-eclipses-with-python.html) - Erik Bernhardsson
