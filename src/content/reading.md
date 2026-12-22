@@ -7,6 +7,7 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 21.12.2026 [Your product is a feature of Claude. It ...](https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude) - PostHog
 - 19.12.2026 [1 year as an engineer in marketing](https://samwho.dev/1-year-in-marketing/) - Sam Rose
 - 18.12.2026 [Announcing external shards in Neki](https://planetscale.com/blog/announcing-external-shards-in-neki) - PlanetScale
 - 17.12.2026 [The Pulse: Anthropic & Microsoft teaming...](https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/) - Gergely Orosz
@@ -38,7 +39,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 04.11.2026 [A new Go API for JSON](https://go.dev/blog/jsonv2) - Go
 - 02.11.2026 [Analytics has changed. Here's what to do...](https://newsletter.posthog.com/p/analytics-changed) - PostHog
 - 29.10.2026 [Upgrading MLflow Pipelines Across a Pyth...](https://engineering.zalando.com/posts/2026/10/upgrading-mlflow-pipelines.html) - Zalando
-- 26.10.2026 [Jobs every engineer should automate with...](https://newsletter.posthog.com/p/scheduled-agents) - PostHog
 - 26.10.2026 [Our Response To The eMudhra Key Disclosu...](https://go.dev/blog/emudhra-incident) - Go
 - 24.10.2026 [Seven years from China](https://world.hey.com/dhh/seven-years-from-china-a63b03cc) - DHH
 - 24.10.2026 [Be a tech bro](https://world.hey.com/dhh/be-a-tech-bro-30db1962) - DHH
