@@ -7,6 +7,7 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 23.12.2026 [A Penny for Your Bots](https://fly.io/blog/a-penny-for-your-bots/) - Fly
 - 21.12.2026 [Your product is a feature of Claude. It ...](https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude) - PostHog
 - 19.12.2026 [1 year as an engineer in marketing](https://samwho.dev/1-year-in-marketing/) - Sam Rose
 - 18.12.2026 [Announcing external shards in Neki](https://planetscale.com/blog/announcing-external-shards-in-neki) - PlanetScale
@@ -14,8 +15,8 @@ This page is automatically updated every night with the latest posts from blogs 
 - 17.12.2026 [Go, 256-bit ECC, and Post-Quantum Crypto...](https://go.dev/blog/go-256ecc-pqc) - Go
 - 16.12.2026 [Raising Agents With Nous Research](https://fly.io/blog/raising-agents-with-nous-research/) - Fly
 - 16.12.2026 [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust) - PlanetScale
-- 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
 - 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
+- 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
 - 14.12.2026 [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - Go
 - 11.12.2026 [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) - PlanetScale
 - 10.12.2026 [The Pulse: new gig offers devs $150-$250...](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/) - Gergely Orosz
@@ -28,7 +29,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 27.11.2026 [September 29 Outage Incident Report: Wha...](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/) - Spotify
 - 23.11.2026 [Stop asking users what they want](https://newsletter.posthog.com/p/user-interviews) - PostHog
 - 23.11.2026 [Holding the Door for Agents](https://fly.io/blog/holding-the-door-for-agents/) - Fly
-- 20.11.2026 [Petsem: Sometimes Dead Is Better](https://fly.io/blog/petsem/) - Fly
 - 19.11.2026 [The Pulse: What can we learn from the Ra...](https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/) - Gergely Orosz
 - 19.11.2026 [When Can You Ship on Offline Evals Alone...](https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/) - Spotify
 - 12.11.2026 [The Pulse: Details of incident.io’s AI...](https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/) - Gergely Orosz
