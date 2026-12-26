@@ -7,6 +7,7 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 25.12.2026 [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/) - Faith Arslan
 - 23.12.2026 [A Penny for Your Bots](https://fly.io/blog/a-penny-for-your-bots/) - Fly
 - 21.12.2026 [Your product is a feature of Claude. It ...](https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude) - PostHog
 - 19.12.2026 [1 year as an engineer in marketing](https://samwho.dev/1-year-in-marketing/) - Sam Rose
@@ -15,8 +16,8 @@ This page is automatically updated every night with the latest posts from blogs 
 - 17.12.2026 [Go, 256-bit ECC, and Post-Quantum Crypto...](https://go.dev/blog/go-256ecc-pqc) - Go
 - 16.12.2026 [Raising Agents With Nous Research](https://fly.io/blog/raising-agents-with-nous-research/) - Fly
 - 16.12.2026 [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust) - PlanetScale
-- 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
 - 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
+- 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
 - 14.12.2026 [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - Go
 - 11.12.2026 [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) - PlanetScale
 - 10.12.2026 [The Pulse: new gig offers devs $150-$250...](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/) - Gergely Orosz
@@ -64,7 +65,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 21.06.2026 [Pledging Another $400,000 to the Zig Sof...](https://mitchellh.com/writing/zig-donation-2026) - Mitchell Hashimoto
 - 17.06.2026 [Local Qwen isn't a worse Opus, it's a di...](https://blog.alexellis.io/local-ai-is-not-opus/) - Alex Ellis
 - 16.06.2026 [Kubernetes runs on feedback loops](https://arslan.io/2026/06/16/kubernetes-runs-on-feedback-loops/) - Faith Arslan
-- 02.06.2026 [Review of the MoErgo Go60 Keyboard](https://arslan.io/2026/06/02/review-of-the-moergo-go60-keyboard/) - Faith Arslan
 - 15.05.2026 [Moving away from Tailwind, and learning ...](https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/) - Julia Evans
 - 04.05.2026 [Links to CSS colour palettes](https://jvns.ca/blog/2026/05/04/css-colour-palettes/) - Julia Evans
 - 25.03.2026 [Resolve Merge Conflicts the Easy Way](https://haacked.com/archive/2026/03/25/resolve-merge-conflicts/) - Phil Haack
