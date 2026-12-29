@@ -7,6 +7,7 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 28.12.2026 [The best of build mode in 2026](https://newsletter.posthog.com/p/the-best-of-build-mode-in-2026) - PostHog
 - 25.12.2026 [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/) - Faith Arslan
 - 23.12.2026 [A Penny for Your Bots](https://fly.io/blog/a-penny-for-your-bots/) - Fly
 - 21.12.2026 [Your product is a feature of Claude. It ...](https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude) - PostHog
@@ -38,7 +39,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 09.11.2026 [AI Product Management at Spotify: A View...](https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/) - Spotify
 - 06.11.2026 [Libghostty 1.0](https://mitchellh.com/writing/libghostty-1-0) - Mitchell Hashimoto
 - 04.11.2026 [A new Go API for JSON](https://go.dev/blog/jsonv2) - Go
-- 02.11.2026 [Analytics has changed. Here's what to do...](https://newsletter.posthog.com/p/analytics-changed) - PostHog
 - 29.10.2026 [Upgrading MLflow Pipelines Across a Pyth...](https://engineering.zalando.com/posts/2026/10/upgrading-mlflow-pipelines.html) - Zalando
 - 26.10.2026 [Our Response To The eMudhra Key Disclosu...](https://go.dev/blog/emudhra-incident) - Go
 - 24.10.2026 [Seven years from China](https://world.hey.com/dhh/seven-years-from-china-a63b03cc) - DHH
