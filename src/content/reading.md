@@ -7,6 +7,7 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 29.12.2026 [GitHub alternatives for the "AI era"](https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/) - Gergely Orosz
 - 28.12.2026 [The best of build mode in 2026](https://newsletter.posthog.com/p/the-best-of-build-mode-in-2026) - PostHog
 - 25.12.2026 [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/) - Faith Arslan
 - 23.12.2026 [A Penny for Your Bots](https://fly.io/blog/a-penny-for-your-bots/) - Fly
@@ -15,8 +16,8 @@ This page is automatically updated every night with the latest posts from blogs 
 - 18.12.2026 [Announcing external shards in Neki](https://planetscale.com/blog/announcing-external-shards-in-neki) - PlanetScale
 - 17.12.2026 [The Pulse: Anthropic & Microsoft teaming...](https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/) - Gergely Orosz
 - 17.12.2026 [Go, 256-bit ECC, and Post-Quantum Crypto...](https://go.dev/blog/go-256ecc-pqc) - Go
-- 16.12.2026 [Raising Agents With Nous Research](https://fly.io/blog/raising-agents-with-nous-research/) - Fly
 - 16.12.2026 [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust) - PlanetScale
+- 16.12.2026 [Raising Agents With Nous Research](https://fly.io/blog/raising-agents-with-nous-research/) - Fly
 - 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
 - 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
 - 14.12.2026 [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - Go
@@ -33,7 +34,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 23.11.2026 [Holding the Door for Agents](https://fly.io/blog/holding-the-door-for-agents/) - Fly
 - 19.11.2026 [The Pulse: What can we learn from the Ra...](https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/) - Gergely Orosz
 - 19.11.2026 [When Can You Ship on Offline Evals Alone...](https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/) - Spotify
-- 12.11.2026 [The Pulse: Details of incident.io’s AI...](https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/) - Gergely Orosz
 - 10.11.2026 [Go Turns 17](https://go.dev/blog/17years) - Go
 - 09.11.2026 [Not everything needs an LLM](https://newsletter.posthog.com/p/decision-models) - PostHog
 - 09.11.2026 [AI Product Management at Spotify: A View...](https://engineering.atspotify.com/2026/11/ai-product-management-at-spotify-a-view-from-three-angles/) - Spotify
