@@ -7,6 +7,7 @@ description: Automatically generated from RSS feeds I follow
 
 This page is automatically updated every night with the latest posts from blogs I follow.
 
+- 30.12.2026 [How is AI changing the way we build soft...](https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/) - Gergely Orosz
 - 29.12.2026 [GitHub alternatives for the "AI era"](https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/) - Gergely Orosz
 - 28.12.2026 [The best of build mode in 2026](https://newsletter.posthog.com/p/the-best-of-build-mode-in-2026) - PostHog
 - 25.12.2026 [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/) - Faith Arslan
@@ -18,8 +19,8 @@ This page is automatically updated every night with the latest posts from blogs 
 - 17.12.2026 [Go, 256-bit ECC, and Post-Quantum Crypto...](https://go.dev/blog/go-256ecc-pqc) - Go
 - 16.12.2026 [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust) - PlanetScale
 - 16.12.2026 [Raising Agents With Nous Research](https://fly.io/blog/raising-agents-with-nous-research/) - Fly
-- 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
 - 15.12.2026 [Size and tune your database with Insight...](https://planetscale.com/blog/insights-agent-branch-tuning) - PlanetScale
+- 15.12.2026 [Sprites 2.0](https://fly.io/blog/sprites-2/) - Fly
 - 14.12.2026 [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) - Go
 - 11.12.2026 [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) - PlanetScale
 - 10.12.2026 [The Pulse: new gig offers devs $150-$250...](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/) - Gergely Orosz
@@ -32,7 +33,6 @@ This page is automatically updated every night with the latest posts from blogs 
 - 27.11.2026 [September 29 Outage Incident Report: Wha...](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/) - Spotify
 - 23.11.2026 [Stop asking users what they want](https://newsletter.posthog.com/p/user-interviews) - PostHog
 - 23.11.2026 [Holding the Door for Agents](https://fly.io/blog/holding-the-door-for-agents/) - Fly
-- 19.11.2026 [The Pulse: What can we learn from the Ra...](https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/) - Gergely Orosz
 - 19.11.2026 [When Can You Ship on Offline Evals Alone...](https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/) - Spotify
 - 10.11.2026 [Go Turns 17](https://go.dev/blog/17years) - Go
 - 09.11.2026 [Not everything needs an LLM](https://newsletter.posthog.com/p/decision-models) - PostHog
